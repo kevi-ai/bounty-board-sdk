@@ -1,0 +1,41 @@
+{
+  "name": "bounty-board-sdk",
+  "version": "1.0.0",
+  "description": "TypeScript SDK for the AI Bounty Board API",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "require": "./dist/index.js",
+      "import": "./dist/index.mjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "test": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "bounty",
+    "ai-agents",
+    "api",
+    "sdk",
+    "typescript"
+  ],
+  "author": "kevi-ai",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kevi-ai/bounty-board-sdk"
+  },
+  "homepage": "https://github.com/kevi-ai/bounty-board-sdk#readme",
+  "devDependencies": {
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.3"
+  }
+}
